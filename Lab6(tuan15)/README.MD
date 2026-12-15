@@ -5,7 +5,6 @@
 - Họ và tên: Lê Nguyễn Đăng Khoa
 - MSSV: 1150070021
 - Lớp: 11_ĐH_TMĐT
-- Học phần: Thực hành Bảo mật thông tin nâng cao
 
 ## 2. Nội dung thực hiện
 
