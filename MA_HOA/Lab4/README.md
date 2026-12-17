@@ -143,6 +143,4 @@ Chương trình đã được kiểm thử với các trường hợp:
 
 LAB 4 đã thực hiện thành công quy trình trao đổi khóa Diffie-Hellman, mã hóa và giải mã dữ liệu, truyền thông qua TCP Socket và lưu lịch sử hoạt động trong SQL Server.
 
-Thông qua bài thực hành, sinh viên hiểu rõ hơn về cơ chế trao đổi khóa, ứng dụng thuật toán mã hóa trong truyền thông mạng và cách xây dựng chương trình Java kết hợp cơ sở dữ liệu.
 
-**Ghi chú:** Chương trình đã kiểm thử trên một máy tính sử dụng địa chỉ localhost. Phần chạy thử trên hai máy tính hoặc máy ảo chưa được thực hiện.
